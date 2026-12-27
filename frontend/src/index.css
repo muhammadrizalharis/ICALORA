@@ -1,0 +1,16 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-paper: #f5f7fc;
+  --color-line: #d9deea;
+  --color-brand: #4338ca;
+  --color-accent: #0e7490;
+}
+
+body {
+  @apply bg-paper text-slate-800 antialiased;
+}
+
+:focus-visible {
+  @apply outline-2 outline-offset-2 outline-accent;
+}

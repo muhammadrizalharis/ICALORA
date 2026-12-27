@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" role="img" aria-label="ICALORA — Academic Integrity Toolkit by MRH INNOVEX">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: -apple-system, 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #fff; text-anchor: middle; animation: muncul 1.2s ease-out both; }
+    .judul { font-size: 60px; font-weight: 700; }
+    .isi { font-size: 18px; animation-delay: .4s; }
+    @keyframes muncul { from { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { text { animation: none; } }
+  </style>
+  <path fill="url(#g)" opacity=".4" d="M0 0V150C200 190 400 190 600 165S1000 120 1200 160V0Z">
+    <animate attributeName="d" dur="16s" repeatCount="indefinite" calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1" values="M0 0V150C200 190 400 190 600 165S1000 120 1200 160V0Z;M0 0V170C200 130 400 135 600 165S1000 195 1200 150V0Z;M0 0V150C200 190 400 190 600 165S1000 120 1200 160V0Z"/>
+  </path>
+  <path fill="url(#g)" d="M0 0V160C200 120 400 125 600 150S1000 190 1200 145V0Z">
+    <animate attributeName="d" dur="12s" repeatCount="indefinite" calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1" values="M0 0V160C200 120 400 125 600 150S1000 190 1200 145V0Z;M0 0V140C200 180 400 175 600 150S1000 115 1200 160V0Z;M0 0V160C200 120 400 125 600 150S1000 190 1200 145V0Z"/>
+  </path>
+  <text class="judul" x="600" y="97">ICALORA</text>
+  <text class="isi" x="600" y="127">Academic Integrity Toolkit by MRH INNOVEX</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 50" role="img" aria-label="Where scholarship meets truth. Pembanding Teks • Pemeriksa Sitasi • Gaya Tulis. Self-contained • Transparan • Tanpa Internet">
+  <style>text { font: 600 21px 'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; fill: #06B6D4; }</style>
+  <clipPath id="k0"><rect x="161" y="0" height="50" width="378"><animate attributeName="width" dur="15s" repeatCount="indefinite" keyTimes="0;0.1333;0.2533;0.3133;1" values="0;378;378;0;0"/></rect></clipPath>
+  <text x="161" y="32" textLength="378" clip-path="url(#k0)">Where scholarship meets truth.</text>
+  <clipPath id="k1"><rect x="54" y="0" height="50" width="0"><animate attributeName="width" dur="15s" repeatCount="indefinite" keyTimes="0;0.3333;0.4667;0.5867;0.6467;1" values="0;0;592;592;0;0"/></rect></clipPath>
+  <text x="54" y="32" textLength="592" clip-path="url(#k1)">Pembanding Teks • Pemeriksa Sitasi • Gaya Tulis</text>
+  <clipPath id="k2"><rect x="73" y="0" height="50" width="0"><animate attributeName="width" dur="15s" repeatCount="indefinite" keyTimes="0;0.6667;0.8;0.92;0.98;1" values="0;0;554;554;0;0"/></rect></clipPath>
+  <text x="73" y="32" textLength="554" clip-path="url(#k2)">Self-contained • Transparan • Tanpa Internet</text>
+</svg>

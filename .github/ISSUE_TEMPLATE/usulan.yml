@@ -1,0 +1,15 @@
+name: Usulkan perbaikan
+description: Ide untuk fitur atau cara menghitung yang baru
+labels: [enhancement]
+body:
+  - type: textarea
+    id: kebutuhan
+    attributes:
+      label: Masalah apa yang ingin diselesaikan?
+    validations:
+      required: true
+  - type: textarea
+    id: usulan
+    attributes:
+      label: Usulan Anda
+      description: Untuk cara menghitung yang baru, sebutkan rujukannya dan hasil dari folder evaluasi bila sudah mencobanya.
